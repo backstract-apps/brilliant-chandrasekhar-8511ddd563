@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: brilliant-chandrasekhar-8511ddd563-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: brilliant-chandrasekhar-8511ddd563
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
